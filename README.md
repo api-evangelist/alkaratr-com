@@ -1,4 +1,4 @@
-# AL-KARA Cosmetics & GCC Store MCP Server
+# AL-KARA
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,103 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AL-KARA Cosmetics & GCC Store MCP Server is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://alkaratr.com/
+AL-KARA is an Istanbul‑based bilingual (Turkish/Arabic) cosmetics and personal‑care retailer. It offers 100 % original products with official invoices and Turkish ÜTS barcode verification, shipping across Turkey and GCC countries. The store provides detailed shipping, payment, return policies, and product guides, and publishes machine‑readable catalogs (JSON, CSV, XML) and a comprehensive llms.txt index.
+
+**Areas:** Company · Cosmetics · PersonalCare · Bilingual · ECommerce
+
+## AL-KARA on APIs.io
+
+Everything profiled for AL-KARA is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alkaratr-com/](https://apis.io/providers/alkaratr-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [AL-KARA Store Agent API](https://apis.io/apis/alkaratr-com/al-kara-store-agent-api/) — Read‑only product catalog, GCC shipping verification, and Model Context Protocol (MCP) server.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AL-KARA Agentic Access](https://apis.io/agentic-access/alkaratr-com/alkaratr-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AL-KARA API Rules](https://apis.io/rules/alkaratr-com/alkaratr-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AL-KARA Domain Security](https://apis.io/security/alkaratr-com/alkaratr-com-domain-security/)
+- [AL-KARA Vulnerability Disclosure](https://apis.io/security/alkaratr-com/alkaratr-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://alkaratr.com/)
+
+## API Evangelist rating
+
+**Kin Score 17.7** — emerging · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 21.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/alkaratr-com/](https://apis.io/providers/alkaratr-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AL-KARA: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/alkaratr-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
